@@ -12,6 +12,10 @@
 
 https://github.com/user-attachments/assets/e3ec6cd7-2a62-4971-9e97-9906aca68265
 
+## Looking for an Uncensored Seedance 2 API?
+
+This application uses standard Seedance 2.0 and Seedance 2 Mini endpoints. For the relaxed-moderation Spicy route family often searched as an uncensored Seedance 2 API, see the [Seedance 2 Spicy API Python SDK](https://github.com/Anil-matcha/Seedance-2-Spicy-API). Provider terms still apply.
+
 ## Related Projects
 
 - [Seedance-2.5-API](https://github.com/SamurAIGPT/Seedance-2.5-API) — Python wrapper for the Seedance 2.5 API — text-to-video, image-to-video, character consistency
