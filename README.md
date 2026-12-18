@@ -54,8 +54,15 @@ This application uses standard Seedance 2.0 and Seedance 2 Mini endpoints. For t
 |-------|---------------|---------------|
 | Seedance 2 | [Playground](https://muapi.ai/playground/seedance-2-vip-image-to-video?utm_source=github&utm_medium=readme&utm_campaign=seedance-2-generator) | [Playground](https://muapi.ai/playground/seedance-2-vip-text-to-video?utm_source=github&utm_medium=readme&utm_campaign=seedance-2-generator) |
 | Seedance 2 Mini | [Playground](https://muapi.ai/playground/seedance-2-mini-image-to-video?utm_source=github&utm_medium=readme&utm_campaign=seedance-2-generator) | [Playground](https://muapi.ai/playground/seedance-2-mini-text-to-video?utm_source=github&utm_medium=readme&utm_campaign=seedance-2-generator) |
+| Seedance 2.6 | [Playground](https://muapi.ai/playground/seedance-2.6-image-to-video?utm_source=github&utm_medium=readme&utm_campaign=seedance-2-generator) | [Playground](https://muapi.ai/playground/seedance-2.6-text-to-video?utm_source=github&utm_medium=readme&utm_campaign=seedance-2-generator) |
 | Seedance 2.1 *(coming soon)* | [Playground](https://muapi.ai/playground/seedance-2.1-image-to-video?utm_source=github&utm_medium=readme&utm_campaign=seedance-2-generator) | [Playground](https://muapi.ai/playground/seedance-2.1-text-to-video?utm_source=github&utm_medium=readme&utm_campaign=seedance-2-generator) |
 | Seedance 2.5 *(coming soon)* | [Playground](https://muapi.ai/playground/seedance-2.5-image-to-video?utm_source=github&utm_medium=readme&utm_campaign=seedance-2-generator) | [Playground](https://muapi.ai/playground/seedance-2.5-text-to-video?utm_source=github&utm_medium=readme&utm_campaign=seedance-2-generator) |
+
+## Using Seedance 2.6
+
+Seedance 2.6 ([muapi.ai/seedance-2.6](https://muapi.ai/seedance-2.6), relaxed-moderation tier at [muapi.ai/seedance-2.6-spicy](https://muapi.ai/seedance-2.6-spicy)) runs on the same Muapi key. To use it here, point the endpoints in `src/lib/config.js` at the 2.6 routes (`https://api.muapi.ai/api/v1/seedance-2.6-text-to-video`, `seedance-2.6-image-to-video`, `seedance-2.6-reference-to-video`; Intl routes use the `seedance-2.6-intl-` prefix) and send `resolution` as `720p`, `1080p` or `4k` with `duration` 4-30.
+
+Muapi pricing per output second without reference video: $0.38 / $0.95 / $1.52 at 720p / 1080p / 4K, with a standing 5% off on the standard and Intl routes ($0.361 / $0.9025 / $1.444). Adjust `getCreditCost` in `src/lib/services/ai.js` to match the rate you choose to charge.
 
 ## 🌐 Live Manifestation
 
